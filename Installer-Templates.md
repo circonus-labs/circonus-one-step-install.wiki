@@ -73,19 +73,25 @@ Configuration templates follow a formatting standard:
 ### Graph
 
 ```json
-...meta, 
-	"variable_metrics": boolean (default: false - does this graph "type-id" contain variable items such as fs, if, etc.),
+{
+	...meta, 
+	"variable_metrics": "boolean",
 	"filter": {
 		"include": [],
 		"exclude": []
 	},
 	"graphs": [
 		{
-			..."valid" circonus graph definition
+			"...graph definition"
 		}
 	]
 }
 ```
+
+* `variable_metrics` - boolean (default: false), does this graph contain variable items such as fs, if, etc.
+* For graphs where `variable_metrics: true`, the `metric_name` property of each item in `datapoints` is a *regular expression* not a literal *string*. These regular expressions will be evaluated against the metrics available from the NAD endpoint. The regular expression should include an extraction grouping '()' which will manifest itself as the `graph_item` in template field interpolation. (e.g. a metric_name of "disk\`([^\`]+)\`reads" would result in the disk *item* being extracted from the literal metric name (e.g. **sda**). Resulting in a *variable metric name* of "disk\`sda\`reads". For each *variable item*, each graph in the configuration template would be created. (e.g. sda [graph 0/1], sdb [graph 0/1], etc.)
+* `filter` - array of strings (for each, *include* and *exclude*) the **graph_item** string will be compared literally (javascript **===**)
+* Circonus API [Graph documentation](https://login.circonus.com/resources/api/calls/graph) for *graph definition*
 
 ### Worksheet
 
