@@ -142,7 +142,7 @@ Default data used for configuration templates:
 }
 ```
 
-We have some additional metadata we'd like to expose `datacenter` and `cluster id`. We want to specify some custom tags and make the metadata available for some custom field interpolation. So we will add a custom options configuration file in `/opt/circonus/cosi/etc/registration-options.json`.
+We have some additional metadata we'd like to expose `datacenter` and `cluster id`. We want to specify some custom tags and make the metadata available for some custom field interpolation. So we will add a custom options configuration file in `/opt/circonus/cosi/etc/registration-options.json`. (and let the installer know about it by adding another command line option `--regconf /opt/circonus/cosi/etc/registration-options.json`.)
 
 ```json
 {
@@ -162,7 +162,7 @@ We have some additional metadata we'd like to expose `datacenter` and `cluster i
 }
 ```
 
-Now, when the system check is created for this host:
+When the system check is created for this host:
 
 1. The `check.display_name` property will be replaced with the interpolation pattern specified.
 1. The `check.tags` property will contain the default cosi tags, as well as, the two new tags specified in `host_tags`.
