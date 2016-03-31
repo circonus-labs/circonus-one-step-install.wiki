@@ -2,18 +2,6 @@
 
 ---
 
-### Endpoints
-
-* [`/`](Supported operating systems)
-* [`/package`](Package)
-* [`/templates`](Available templates)
-* [`/template`](Specific template)
-* [`/install`](Install)
-* [`/install/config`](Install config)
-* [`/broker`](Broker)
-
----
-
 ## Supported operating systems
 
 ```sh
