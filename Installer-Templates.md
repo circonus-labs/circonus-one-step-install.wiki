@@ -30,3 +30,69 @@ For example: (in `/opt/circonus/cosi/registration`)
 The artifacts from each step of the process are retained, as well as logged, to ensure that troubleshooting is as efficient as possible, complete traceability. Enabling *desktop debugging* rather than needing to fully reproduce the **exact** environment and circumstances.
 
 When issues occur send a description of the issue with a file made with: `cd /opt/circonus/cosi && tar -zcf cosi-issue.tgz log/ registration/`
+
+### Format
+
+Configuration templates follow a formatting standard:
+
+* JSON
+* A *meta data* section containing ancillary data **about** the template
+* A *config* section containing the skeleton of what would be sent to the Circonus API
+
+#### Meta
+
+```json
+{
+	"type": "(check|graph|worksheet)",
+	"id": "what is this template for... e.g. (system|cpu|fs|vm|etc)",
+	"description": "an english language description of the template and its purpose",
+	"version": "semver",
+	"notes": [
+		"array of strings containing notes for using the template"
+	]
+}
+```
+
+> note: type-id **must** also be derivable from the file name e.g. file name=check-system.json, type must equal "check" and id must equal "system".
+
+#### Check
+
+```json
+{
+	...meta, 
+	"check": {
+			"...check bundle definition"
+	}
+}
+```
+
+* Circonus API [Check Bundle documentation](https://login.circonus.com/resources/api/calls/check_bundle) for *check bundle definition*
+
+
+
+### Graph
+
+```json
+...meta, 
+	"variable_metrics": boolean (default: false - does this graph "type-id" contain variable items such as fs, if, etc.),
+	"filter": {
+		"include": [],
+		"exclude": []
+	},
+	"graphs": [
+		{
+			..."valid" circonus graph definition
+		}
+	]
+}
+```
+
+### Worksheet
+
+```json
+...meta, 
+	"check": {
+			..."valid" circonus check definition
+	}
+}
+```
