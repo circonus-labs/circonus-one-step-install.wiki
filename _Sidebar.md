@@ -7,4 +7,3 @@
   * [Hooks](Installer-Hooks)
 * [Site](Site)
   * [API](Site-API)
-  * [Running](Site-Running)
