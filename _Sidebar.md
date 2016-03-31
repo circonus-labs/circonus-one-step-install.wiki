@@ -4,6 +4,7 @@
   * [Options](Installer-Options)
   * [Templates](Installer-Templates)
   * [Registration](Installer-Registration)
+  * [Hooks](Installer-Hooks)
 * [Site](Site)
   * [API](Site-API)
   * [Running](Site-Running)
