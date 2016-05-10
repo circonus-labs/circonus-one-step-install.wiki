@@ -5,6 +5,7 @@
 ### remote
 
 ```sh
+sudo -i
 \curl -sSL "https://onestep.circonus.com/install" \
   | bash -s -- \
   --key ... \
@@ -15,7 +16,7 @@
 
 ```sh
 curl -o cosi-install.sh "https://onestep.circonus.com/install"
-bash cosi-install.sh --key ... --app ...
+sudo bash cosi-install.sh --key ... --app ...
 ```
 
 or
@@ -23,7 +24,14 @@ or
 ```sh
 curl -o cosi-install.sh "https://onestep.circonus.com/install"
 chmod 700 cosi-install.sh
-./cosi-install.sh --key ... --app ...
+sudo ./cosi-install.sh --key ... --app ...
+```
+
+or 
+
+```sh
+sudo rpm -ivh "https://onestep.circonus.com/install/rpm"
+sudo /opt/circonus/cosi/bin/cosi-install.sh --key ... --app ...
 ```
 
 ## Information
