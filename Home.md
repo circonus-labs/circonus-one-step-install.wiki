@@ -22,10 +22,12 @@ The cosi installer has been run on (currently supports):
 * CentOS 6.7 x86_64
 * CentOS 6.6 x86_64
 * CentOS 6.3 x86_64
+* CentOS 5.4 x86_64
+* OmniOS r151014 amd64
 * Ubuntu 14.04 x86_64
 * Ubuntu 12.04 x86_64
 
-> **Note:** In _theory_, CentOS 5 and the x86 architectures of the above releases are also supported but they **have not** been tested yet (2016-03-30). If you require that CentOS 5 or a specific x86 architecture be supported urgently, please send an email to [support@circonus.com](mailto:support@circonus.com?subject=COSI x86 support request) with specifics regarding the distribution and version.
+> **Note:** In _theory_, the other point releases (of CentOS 5,6,7) and x86 architectures of the above releases are also supported but they **have not** been tested yet (2016-05-20). If you require that a specific OS distribution release/architecture be supported urgently, please post a message in the Circonus Labs Slack #tools channel([web](https://circonus-labs.slack.com/messages/tools)|[desktop](slack://circonus-labs.slack.com/messages/tools)) or send an email to [support@circonus.com](mailto:support@circonus.com?subject=COSI x86 support request) with specifics regarding the distribution and version.
 
 The cosi site has been tested on:
 
