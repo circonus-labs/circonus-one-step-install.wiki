@@ -23,6 +23,7 @@ The cosi installer has been run on (currently supports):
 * CentOS 6.6 x86_64
 * CentOS 6.3 x86_64
 * CentOS 5.4 x86_64
+* RedHat 7.2 x86_64 (tested on aws ec2 instance using amazon's redhat7 ami)
 * OmniOS r151014 amd64
 * Ubuntu 14.04 x86_64
 * Ubuntu 12.04 x86_64
