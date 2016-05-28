@@ -28,7 +28,11 @@ The cosi installer has been run on (currently supports):
 * Ubuntu 14.04 x86_64
 * Ubuntu 12.04 x86_64
 
-> **Note:** In _theory_, the other point releases (of CentOS 5,6,7) and x86 architectures of the above releases are also supported but they **have not** been tested yet (2016-05-20). If you require that a specific OS distribution release/architecture be supported urgently, please post a message in the Circonus Labs Slack #tools channel([web](https://circonus-labs.slack.com/messages/tools)|[desktop](slack://circonus-labs.slack.com/messages/tools)) or send an email to [support@circonus.com](mailto:support@circonus.com?subject=COSI x86 support request) with specifics regarding the distribution and version.
+> **Important note for NAT**: Ensure the Circonus Broker will be able to connect, to the system being setup, on TCP port 2609. (e.g. An AWS security group.) Alternatively, use the `--agent push` cosi-install command line parameter (after --key and --app) to enable *sending* metrics to Circonus. 
+> 
+> Note that the **Play** functionality in the Circonus UI is limited when metrics are being sent(**pushed**) from a system to a Circonus Broker rather than being actively requested(**pulled**) from the system by the Broker.
+
+In _theory_, the other point releases (of CentOS 5,6,7) and x86 architectures of the above releases are also supported but they **have not** been tested yet (2016-05-20). If you require that a specific OS distribution release/architecture be supported urgently, please post a message in the Circonus Labs Slack #tools channel([web](https://circonus-labs.slack.com/messages/tools)|[desktop](slack://circonus-labs.slack.com/messages/tools)) or send an email to [support@circonus.com](mailto:support@circonus.com?subject=COSI x86 support request) with specifics regarding the distribution and version.
 
 The cosi site has been tested on:
 
