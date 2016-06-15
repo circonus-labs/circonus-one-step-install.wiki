@@ -28,7 +28,7 @@ The cosi installer has been run on (currently supports):
 * Ubuntu 14.04 x86_64
 * Ubuntu 12.04 x86_64
 
-> **Important note for NAT**: Ensure the Circonus Broker will be able to connect, to the system being setup, on TCP port 2609. (e.g. An AWS security group.) Alternatively, use the `--agent push` cosi-install command line parameter (after --key and --app) to enable *sending* metrics to Circonus, or `--agent reverse` to instruct NAD to establish a connectionto the Broker and have the Broker begin requesting metrics through this reverse connection.
+> **Important note for NAT**: Ensure the Circonus Broker will be able to connect, to the system being setup, on TCP port 2609. (e.g. An AWS security group.) Alternatively, use the `--agent push` cosi-install command line parameter (after --key and --app) to enable *sending* metrics to Circonus, or `--agent reverse` to instruct NAD to establish a connection to the Broker and have the Broker begin requesting metrics through this reverse connection.
 > 
 > Note that the **Play** functionality in the Circonus UI is limited when metrics are being sent(**pushed**) from a system to a Circonus Broker rather than being actively requested(**pulled**) from the system by the Broker.
 
