@@ -34,6 +34,13 @@ sudo rpm -ivh "https://onestep.circonus.com/install/rpm"
 sudo /opt/circonus/cosi/bin/cosi-install.sh --key ... --app ...
 ```
 
+### Important note for NAT
+
+Ensure the Circonus Broker will be able to connect, to the system being setup, on TCP port 2609. (e.g. An AWS security group.) Alternatively, use the `--agent push` cosi-install command line parameter (after `--key` and `--app`) to enable sending metrics to Circonus, or `--agent reverse` (recommended) to instruct NAD to establish a connection to the Broker and have the Broker begin requesting metrics through this reverse connection.
+
+Note that the Play functionality in the Circonus UI is limited when metrics are being sent (pushed) from a system to a Circonus Broker rather than being actively requested(pulled) from the system by the Broker.
+
+
 ## Information
 
 1. `/opt/circonus/cosi` is the default cosi location.
@@ -45,4 +52,3 @@ sudo /opt/circonus/cosi/bin/cosi-install.sh --key ... --app ...
 	* `template-*` configuration templates retrieved from cosi-site.
 	* `config-*` configurations cosi registration utility generated for this specific host using the templates.
 	* `registration-*` results returned from Circonus API calls to create each check, graph, and worksheet.
-
