@@ -24,9 +24,6 @@ Options
                   push = Install NAD, metrics will be sent to broker at an interval
                   Note: If NAD is already installed, installation will be skipped
 
-  [--statsd]      Enable install of the StatsD server.
-  [--statsdport]  StatsD port [8125].
-
   [--regconf]     Configuration file with custom options to use during registration.
 
   [--target]      Host IP/hostname to use as check target.
