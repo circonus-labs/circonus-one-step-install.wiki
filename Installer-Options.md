@@ -7,7 +7,7 @@ Circonus One Step Install Help
 
 Options
 
-  --key           Circonus API key/token **${BOLD}REQUIRED${NORMAL}**
+  --key           Circonus API key/token **REQUIRED**
 
   --app           Circonus API app name (authorized w/key) Default: cosi
 
