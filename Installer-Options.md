@@ -91,8 +91,8 @@ The installer will check for an options file located at `/etc/default/cosi`. Thi
 # registration options/customizations
 #cosi_regopts_conf=""
 
-# Node Agent mode (push|pull) default: pull
-#cosi_agent_mode="pull"
+# Node Agent mode (push|pull|reverse) default: reverse
+#cosi_agent_mode="reverse"
 
 # Agent package install command (derived in cosi-install script
 # based on OS distribution Ubuntu=dpkg, RedHat|CentOS=rpm)
