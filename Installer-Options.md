@@ -5,37 +5,41 @@
 
 Circonus One Step Install Help
 
-Usage
-
-  cosi-install --key <apikey> [options]
-
 Options
 
-  --key         Circonus API key/token **REQUIRED**
+  --key           Circonus API key/token **${BOLD}REQUIRED${NORMAL}**
 
-  --app         Circonus API app name (authorized w/key) Default: cosi
+  --app           Circonus API app name (authorized w/key) Default: cosi
 
-  [--cosiurl]   COSI URL Default: https://onestep.circonus.com/
+  [--cosiurl]     COSI URL Default: https://onestep.circonus.com/
 
-  [--apiurl]    Circonus API URL Default: https://api.circonus.com/
+  [--apiurl]      Circonus API URL Default: https://api.circonus.com/
 
-  [--agent]     Agent mode (pull|push) Default: pull
-                pull = Install NAD, broker will connect to system and request metrics
-                push = Install NAD, metrics will be sent to broker at an interval
-                Note: If NAD is already installed, installation will be skipped
+  [--agent]       Agent mode. Default: reverse
+                  reverse = Install NAD, NAD will open connection to broker.
+                            broker will request metrics through reverse connection.
+                  revonly = reverse *ONLY* ensure target will not resolve by prefixing
+                            with 'REV:'
+                  pull = Install NAD, broker will connect to system and request metrics
+                  push = Install NAD, metrics will be sent to broker at an interval
+                  Note: If NAD is already installed, installation will be skipped
 
-  [--regconf]   Configuration file with custom options to use during registration.
-  
-  [--noreg]     Do not attempt to register this system. Using this option
-                will *require* that the system be manually registered.
-                Default: register system (creating check, graphs, and worksheet)
+  [--statsd]      Enable install of the StatsD server.
+  [--statsdport]  StatsD port [8125].
 
-  [--save]      Save the configuration (/etc/default/cosi) for future use
-                Default: do not save
+  [--regconf]     Configuration file with custom options to use during registration.
 
-  [--help]      This message
+  [--target]      Host IP/hostname to use as check target.
 
-  [--trace]     Enable tracing, output debugging messages
+  [--broker]      Broker to use ('Group ID' from a Broker on the Brokers page in Circonus UI).
+
+  [--noreg]       Do not attempt to register this system. Using this option
+                  will *require* that the system be manually registered.
+                  Default: register system (creating check, graphs, and worksheet)
+
+  [--help]        This message
+
+  [--trace]       Enable tracing, output debugging messages
 
 ```
 
