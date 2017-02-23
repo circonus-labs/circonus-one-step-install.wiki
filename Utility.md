@@ -1,7 +1,7 @@
 COSI comes with a utility located at `/opt/circonus/cosi/bin/cosi`
 
 ```
-/opt/circonus/cosi/bin/cosi help
+$ /opt/circonus/cosi/bin/cosi help
 
   Usage: cosi [options] [command]
 
