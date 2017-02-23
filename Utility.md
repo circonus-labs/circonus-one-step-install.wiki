@@ -89,6 +89,8 @@ $  /opt/circonus/cosi/bin/cosi reset -h
 
 ## Check
 
+Manage checks.
+
 ```
 $  /opt/circonus/cosi/bin/cosi help check
 
@@ -111,6 +113,8 @@ $  /opt/circonus/cosi/bin/cosi help check
 
 ## Graph
 
+Manage graphs.
+
 ```
 $ /opt/circonus/cosi/bin/cosi help graph
 
@@ -131,6 +135,8 @@ $ /opt/circonus/cosi/bin/cosi help graph
 ```
 
 ## Worksheet
+
+Manage worksheets.
 
 ```
 $  /opt/circonus/cosi/bin/cosi help worksheet
@@ -153,6 +159,8 @@ $  /opt/circonus/cosi/bin/cosi help worksheet
 
 ## Rulesets
 
+Manage rulesets.
+
 ```
 $ /opt/circonus/cosi/bin/cosi help rulesets
 
@@ -174,6 +182,8 @@ $ /opt/circonus/cosi/bin/cosi help rulesets
 
 ## Plugin
 
+Manage NAD plugins with cosi support.
+
 ```
 $ /opt/circonus/cosi/bin/cosi help plugin
 
@@ -194,6 +204,8 @@ $ /opt/circonus/cosi/bin/cosi help plugin
 
 ## Tempalte
 
+Fetch and display information about templates.
+
 ```
 $  /opt/circonus/cosi/bin/cosi help template
 
@@ -213,6 +225,8 @@ $  /opt/circonus/cosi/bin/cosi help template
 ```
 
 ## Broker
+
+Displays information about brokers which are available given the current configuration.
 
 ```
 $ /opt/circonus/cosi/bin/cosi help broker
@@ -235,6 +249,8 @@ $ /opt/circonus/cosi/bin/cosi help broker
 
 ## Register
 
+Can be used to re-register a system, if the cosi configuration files exist. Or, in an orchestration scenario, pre-seeding a system with the needed packages, configs, and then running registration manually.
+
 ```
 $ /opt/circonus/cosi/bin/cosi help register
 
@@ -248,6 +264,8 @@ $ /opt/circonus/cosi/bin/cosi help register
 ```
 
 ## Reset
+
+Use to *reset* a system, deleting the check(s), graph(s), worksheet(s), etc. created during registration.
 
 ```
 $ /opt/circonus/cosi/bin/cosi help reset
