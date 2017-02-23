@@ -38,10 +38,10 @@ Will list the checks for this host which were created with this tool.
 There may be other checks in Circonus which were not created by COSI.
 ```
 
-Help for each command is accessed by passing `help` on the command line, for example:
+Help for each command is accessed by passing `help <cmd>` on the command line, for example:
 
 ```
-$ /opt/circonus/cosi/bin/cosi check help
+$ /opt/circonus/cosi/bin/cosi help check
 
   Usage: cosi-check [options] [command]
 
@@ -58,4 +58,26 @@ $ /opt/circonus/cosi/bin/cosi check help
 
     -h, --help     output usage information
     -V, --version  output the version number
+```
+
+Or, by passing `-h` or `--help` to the command directly, for example:
+
+```
+$  /opt/circonus/cosi/bin/cosi reset -h
+
+  Usage: cosi-reset [options]
+
+  Options:
+
+    -h, --help            output usage information
+    -V, --version         output the version number
+    -a, --all             Delete all COSI checks, graphs, and worksheets for this host
+    -c, --check [id]      Delete COSI check with [id] or all checks for this host
+    -g, --graph [id]      Delete COSI graph with [id] or all graphs for this host
+    -d, --dashboard [id]  Delete COSI dashboard with [id] or all dashboards for this host
+    -w, --worksheet [id]  Delete COSI worksheet with [id] or all worksheets for this host
+    -r, --ruleset [id]    Delete COSI ruleset with [id] or all rulesets
+    --notemplate          Keep template files, do not remove with registration and config files.
+    --configs             Remove the COSI configuration files. Combine with --all for a re-install.
+    -q, --quiet           Only error output
 ```
