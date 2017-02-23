@@ -6,5 +6,6 @@
   * [Registration](Installer-Registration)
   * [Hooks](Installer-Hooks)
 * [Utility](Utility)
+  # [Overview](Utility#Overview)
 * [Site](Site)
   * [API](Site-API)
