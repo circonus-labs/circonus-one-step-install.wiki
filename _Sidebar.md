@@ -5,5 +5,6 @@
   * [Templates](Installer-Templates)
   * [Registration](Installer-Registration)
   * [Hooks](Installer-Hooks)
+* [Utility](Utility)
 * [Site](Site)
   * [API](Site-API)
