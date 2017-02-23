@@ -1,3 +1,5 @@
+# Overview
+
 COSI comes with a utility located at `/opt/circonus/cosi/bin/cosi`. You can add `/opt/circonus/cosi/bin` to your `PATH` for easier access.
 
 ```
