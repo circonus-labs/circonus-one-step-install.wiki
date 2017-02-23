@@ -1,6 +1,6 @@
 COSI comes with a utility located at `/opt/circonus/cosi/bin/cosi`
 
-```sh
+```
 $ /opt/circonus/cosi/bin/cosi help
 
   Usage: cosi [options] [command]
@@ -40,7 +40,7 @@ There may be other checks in Circonus which were not created by COSI.
 
 Help for each command is accessed by passing `help` on the command line, for example:
 
-```sh
+```
 $ /opt/circonus/cosi/bin/cosi check help
 
   Usage: cosi-check [options] [command]
