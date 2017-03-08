@@ -2,10 +2,19 @@
 
 If nad the nad process fails/stops for some reason, Try running it manually as so:
 
+## Debian & Ubuntu
 ```
 export PATH="/opt/circonus/embedded/bin:$PATH"
 export NODE_PATH="/opt/circonus/lib/node_modules"
 source /etc/default/nad
+/opt/circonus/sbin/nad $NAD_OPTS
+```
+
+## RHEL based
+```
+export PATH="/opt/circonus/embedded/bin:$PATH"
+export NODE_PATH="/opt/circonus/lib/node_modules"
+source /etc/sysconfig/nad
 /opt/circonus/sbin/nad $NAD_OPTS
 ```
 
