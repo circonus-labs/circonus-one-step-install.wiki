@@ -1,6 +1,6 @@
 # Debugging `nad`
 
-If nad the nad process fails/stops for some reason, Try running it manually as so:
+If the nad process fails/stops for any reason, try running it manually:
 
 ## Debian & Ubuntu
 ```
