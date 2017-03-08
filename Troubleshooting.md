@@ -13,3 +13,7 @@ source /etc/default/nad
 
 On systems using systemd (Ubuntu/RHEL/CentOS) use sysctrl to start/stop nad.
 Eventhought there is an init script `/etc/init.d/nad` might be installed.
+
+# API Token
+
+Make sure to allow nad to use the API token you provided. By either setting the "Default App State" to "Allow" (default) or manually authorizing the application.
