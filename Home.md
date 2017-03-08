@@ -45,3 +45,5 @@ The cosi site has been tested on:
 * Ubuntu 14.04 x86_64
  
 > **Note:** The cosi site is **optional**. It does not need to be installed unless customization to support a specific environment is needed, or, the hosts in the environment are not able to access the internet. Circonus provides, and maintains, a public cosi site at [onestep.circonus.com](https://onestep.circonus.com/).
+
+**Running into issues?** Check out the [Troubleshooting](https://github.com/circonus-labs/circonus-one-step-install/wiki/Troubleshooting) section.
