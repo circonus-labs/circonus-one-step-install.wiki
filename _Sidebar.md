@@ -5,6 +5,7 @@
   * [Templates](Installer-Templates)
   * [Registration](Installer-Registration)
   * [Hooks](Installer-Hooks)
+  * [Troubleshooting](Troubleshooting)
 * [Utility](Utility)
   * [Overview](Utility#overview)
   * Commands
