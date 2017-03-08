@@ -23,12 +23,16 @@ The cosi installer has been run on (currently supports):
 * CentOS 6.6 x86_64
 * CentOS 6.3 x86_64
 * CentOS 5.4 x86_64
+* RedHat 6.5 x86_64
 * RedHat 7.2 x86_64 (tested on aws ec2 instance using amazon's redhat7 ami)
 * OmniOS r151014 amd64
+* Ubuntu 16.04 x86_64
 * Ubuntu 14.04 x86_64
 * Ubuntu 12.04 x86_64
+* Debian 7.11 x86_64
+* Debian 8.7 x86_64
 
-> **Important note for NAT**: Ensure the Circonus Broker will be able to connect, to the system being setup, on TCP port 2609. (e.g. An AWS security group.) Alternatively, use the `--agent push` cosi-install command line parameter (after --key and --app) to enable *sending* metrics to Circonus, or `--agent reverse` to instruct NAD to establish a connection to the Broker and have the Broker begin requesting metrics through this reverse connection.
+> **Important note for NAT**: If using the `--agent pull` cosi-install command line parameter - ensure the Circonus Broker will be able to connect to the host on TCP port 2609. (e.g. An AWS security group.) The default mode for a cosi NAD installation is `--agent reverse` - where the host connects to the Circonus Broker rather than the Circonus Broker connecting to the host.
 > 
 > Note that the **Play** functionality in the Circonus UI is limited when metrics are being sent(**pushed**) from a system to a Circonus Broker rather than being actively requested(**pulled**) from the system by the Broker.
 
@@ -39,5 +43,5 @@ The cosi site has been tested on:
 * OmniOS r151014
 * CentOS 7.2 x86_64
 * Ubuntu 14.04 x86_64
-
+ 
 > **Note:** The cosi site is **optional**. It does not need to be installed unless customization to support a specific environment is needed, or, the hosts in the environment are not able to access the internet. Circonus provides, and maintains, a public cosi site at [onestep.circonus.com](https://onestep.circonus.com/).
