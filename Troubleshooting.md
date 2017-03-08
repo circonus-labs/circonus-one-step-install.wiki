@@ -20,8 +20,7 @@ source /etc/sysconfig/nad
 
 # Systemd
 
-On systems using systemd (Ubuntu/RHEL/CentOS) use sysctrl to start/stop nad.
-Eventhought there is an init script `/etc/init.d/nad` might be installed.
+On systems using systemd (Ubuntu/RHEL/CentOS) use `systemctl` to start/stop/restart nad.
 
 # API Token
 
