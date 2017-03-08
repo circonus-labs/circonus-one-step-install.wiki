@@ -1,0 +1,15 @@
+# Debugging `nad`
+
+If nad the nad process fails/stops for some reason, Try running it manually as so:
+
+```
+export PATH="/opt/circonus/embedded/bin:$PATH"
+export NODE_PATH="/opt/circonus/lib/node_modules"
+source /etc/default/nad
+/opt/circonus/sbin/nad $NAD_OPTS
+```
+
+# Systemd
+
+On systems using systemd (Ubuntu/RHEL/CentOS) use sysctrl to start/stop nad.
+Eventhought there is an init script `/etc/init.d/nad` might be installed.
