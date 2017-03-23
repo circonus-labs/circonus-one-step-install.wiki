@@ -27,3 +27,11 @@ On systems using systemd (Ubuntu/RHEL/CentOS) use `systemctl` to start/stop/rest
 ## API Token
 
 Make sure to allow nad to use the API token you provided. By either setting the "Default App State" to "Allow" (default) or manually authorizing the application.
+
+## Reinstalling
+
+1. Run cosi reset to remove graphs, worksheets, dashboards, checks, and configuration files.  `/opt/circonus/cosi/bin/cosi reset -a --configs`
+1. Ensure that `/etc/{sysconfig|default}/nad` does not contain any reverse configuration.
+1. Re-run install.
+
+If there are issues with starting nad, see the above troubleshooting items.
