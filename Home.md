@@ -15,22 +15,38 @@ Given the objective, cosi must be opinionated regarding certain steps. The [Circ
 
 There are two distinct components within the [cosi repository](https://github.com/circonus/circonus-one-step-install). The **site** and the **installer**. The site is comprised of a node script providing a simple API to serve the installer itself, [check, graph, worksheet] configuration templates, and pointers to the [NAD packages](http://updates.circonus.net/node-agent/packages/) available form Circonus. The installer is composed of a shell script which interacts with the site to orchestrate the installation process.
 
-The cosi installer has been run on (currently supports):
+A list of supported distributions can be retrieved via `curl https://onestep.circonus.com/`
 
-* CentOS 7.2 x86_64
-* CentOS 7.1 x86_64
-* CentOS 6.7 x86_64
-* CentOS 6.6 x86_64
-* CentOS 6.3 x86_64
-* CentOS 5.4 x86_64
-* RedHat 6.5 x86_64
-* RedHat 7.2 x86_64 (tested on aws ec2 instance using amazon's redhat7 ami)
-* OmniOS r151014 amd64
-* Ubuntu 16.04 x86_64
-* Ubuntu 14.04 x86_64
-* Ubuntu 12.04 x86_64
-* Debian 7.11 x86_64
-* Debian 8.7 x86_64
+The current list is as follows:
+
+```json
+{
+  "description": "Circonus One Step Install",
+  "supported": [
+    "Ubuntu 16.04 x86_64",
+    "Ubuntu 14.04 i386",
+    "Ubuntu 14.04 x86_64",
+    "Ubuntu 12.04 i386",
+    "Ubuntu 12.04 x86_64",
+    "CentOS 5 x86_64",
+    "CentOS 5 i386",
+    "CentOS 6 x86_64",
+    "CentOS 6 i686",
+    "CentOS 7 x86_64",
+    "RedHat 6 x86_64",
+    "RedHat 7 x86_64",
+    "Oracle 7 x86_64",
+    "OmniOS 151014 amd64",
+    "amzn 2016.03 x86_64",
+    "amzn 2017.03 x86_64",
+    "debian 7 x86_64",
+    "debian 8 x86_64",
+    "debian 9 x86_64",
+    "FreeBSD 11.0 amd64"
+  ],
+  "version": "2.3.2"
+}
+```
 
 > **Important note for NAT**: If using the `--agent pull` cosi-install command line parameter - ensure the Circonus Broker will be able to connect to the host on TCP port 2609. (e.g. An AWS security group.) The default mode for a cosi NAD installation is `--agent reverse` - where the host connects to the Circonus Broker rather than the Circonus Broker connecting to the host.
 > 
