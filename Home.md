@@ -42,9 +42,14 @@ The current list is as follows:
     "debian 7 x86_64",
     "debian 8 x86_64",
     "debian 9 x86_64",
-    "FreeBSD 11.0 amd64"
+    "FreeBSD 11.0 amd64",
+    "FreeBSD 12.0 amd64",
+    "raspbian 8 armv6l",
+    "raspbian 8 armv7l",
+    "raspbian 9 armv6l",
+    "raspbian 9 armv7l"
   ],
-  "version": "2.3.2"
+  "version": "2.7.1"
 }
 ```
 
